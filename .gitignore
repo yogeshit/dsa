@@ -1,0 +1,27 @@
+
+# Compiled executables
+*.out
+*.exe
+*.o
+*.a
+
+# Executables without extension
+hello
+main
+a.out
+
+# Debug files
+*.dSYM/
+*.core
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
